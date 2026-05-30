@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-05-30T01:52:10.778Z",
+  "watchlist": [
+    "SOL",
+    "JUP",
+    "USDC"
+  ],
+  "ranked": [
+    {
+      "query": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "organicScore": 95.92883033282978,
+      "audit": {
+        "mintAuthorityDisabled": true,
+        "freezeAuthorityDisabled": true,
+        "topHoldersPercentage": 16.15048174802767,
+        "devMints": 1
+      },
+      "createdAt": "2024-06-07T10:56:42.584Z",
+      "liquidity": 2701531.0664802487,
+      "usdPrice": 0.1901175049557979,
+      "blockId": 423059982,
+      "decimals": 6,
+      "priceChange24h": 7.092114092449971,
+      "risk": {
+        "score": 24,
+        "label": "low",
+        "components": {
+          "changeRisk": 14.184228184899942,
+          "liquidityRisk": 10,
+          "organicRisk": 0,
+          "auditRisk": 0
+        }
+      }
+    },
+    {
+      "query": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL",
+      "name": "Wrapped SOL",
+      "organicScore": 99.20821339483814,
+      "audit": {
+        "mintAuthorityDisabled": true,
+        "freezeAuthorityDisabled": true,
+        "topHoldersPercentage": 0.5872489194464684,
+        "devMints": 1
+      },
+      "createdAt": "2024-06-05T08:55:25.527Z",
+      "liquidity": 682132621.7350888,
+      "usdPrice": 82.63990620881393,
+      "blockId": 423059982,
+      "decimals": 9,
+      "priceChange24h": 0.6919671101570611,
+      "risk": {
+        "score": 1,
+        "label": "low",
+        "components": {
+          "changeRisk": 1.3839342203141223,
+          "liquidityRisk": 0,
+          "organicRisk": 0,
+          "auditRisk": 0
+        }
+      }
+    },
+    {
+      "query": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "organicScore": 100,
+      "audit": {
+        "topHoldersPercentage": 24.442700625817242,
+        "devBalancePercentage": 2.3703433680650216e-7,
+        "devMints": 1
+      },
+      "createdAt": "2024-06-05T08:55:25.527Z",
+      "liquidity": 435096461.7559001,
+      "usdPrice": 0.9997127263998901,
+      "blockId": 423059982,
+      "decimals": 6,
+      "priceChange24h": 0.008772773973504271,
+      "risk": {
+        "score": 0,
+        "label": "low",
+        "components": {
+          "changeRisk": 0.017545547947008543,
+          "liquidityRisk": 0,
+          "organicRisk": 0,
+          "auditRisk": 0
+        }
+      }
+    }
+  ]
+}

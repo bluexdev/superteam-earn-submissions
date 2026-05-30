@@ -1,0 +1,21 @@
+{
+  "name": "jupiter-risk-radar",
+  "version": "0.1.0",
+  "description": "A small Jupiter API experiment that ranks Solana tokens by price/liquidity risk and produces an actionable DX report.",
+  "type": "module",
+  "bin": {
+    "jupiter-risk-radar": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "jupiter",
+    "solana",
+    "defi",
+    "risk",
+    "superteam"
+  ],
+  "license": "MIT"
+}
